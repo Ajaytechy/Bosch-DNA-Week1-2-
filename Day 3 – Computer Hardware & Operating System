@@ -5,3 +5,161 @@
 5. Input and Output devices.
 6. Operating System functions.
 7. Files and folders.
+
+# Day 3 – Computer Hardware, Operating System and File Basics
+
+**Challenge:** Bosch DNA – Engineering Innovation Challenges  
+**Organizer:** Bosch  
+**Domain:** Domain 3 – Emerging Technologies
+
+## 1. Introduction to Computer Hardware
+
+Computer hardware refers to the physical components of a computer that can be seen and touched.
+
+### Major Hardware Components
+
+**1. CPU (Central Processing Unit)**
+
+CPU is known as the brain of the computer. It executes instructions and performs calculations.
+
+Main components:
+- ALU – Performs arithmetic and logical operations.
+- CU – Controls and coordinates computer operations.
+- Registers – Store small amounts of data temporarily.
+
+**2. RAM (Random Access Memory)**
+
+RAM is temporary memory used to store data and instructions while programs are running.
+
+**3. ROM (Read Only Memory)**
+
+ROM is non-volatile memory used to store important firmware instructions.
+
+**4. Storage Devices**
+
+Storage devices are used to save data permanently.
+
+Examples:
+- HDD – Hard Disk Drive.
+- SSD – Solid State Drive.
+- USB Flash Drive.
+
+## 2. Input and Output Devices
+
+### Input Devices
+
+Input devices are used to enter data into a computer.
+
+Examples:
+- Keyboard
+- Mouse
+- Scanner
+- Microphone
+- Webcam
+
+### Output Devices
+
+Output devices display or produce processed information.
+
+Examples:
+- Monitor
+- Printer
+- Speakers
+- Projector
+
+## 3. Introduction to Operating Systems
+
+An Operating System (OS) is system software that manages computer hardware and software resources.
+
+### Functions of an Operating System
+
+1. Process Management – Manages running programs.
+2. Memory Management – Allocates and manages memory.
+3. File Management – Organises files and folders.
+4. Device Management – Controls connected devices.
+5. Security Management – Protects system resources.
+
+### Examples of Operating Systems
+
+- Windows
+- Linux
+- macOS
+- Android
+- iOS
+
+## 4. File and Folder Basics
+
+A file is a collection of data stored with a name.
+
+A folder is a container used to organise files and other folders.
+
+### Common File Extensions
+
+| Extension | File Type |
+|---|---|
+| .txt | Text file |
+| .py | Python file |
+| .pdf | PDF document |
+| .docx | Word document |
+| .jpg | Image file |
+| .ipynb | Jupyter Notebook |
+| .md | Markdown file |
+
+### File Operations
+
+- Create – Make a new file or folder.
+- Rename – Change the name.
+- Copy – Create another copy.
+- Move – Transfer to another location.
+- Delete – Remove a file or folder.
+
+## 5. Difference Between HDD and SSD
+
+| HDD | SSD |
+|---|---|
+| Uses magnetic disks | Uses flash memory |
+| Has moving parts | Has no moving parts |
+| Generally slower | Generally faster |
+| Usually cheaper per GB | Usually more expensive per GB |
+
+## 6. Practical Activity
+
+### Activity 1: Identify Hardware Components
+
+Identify the following components in a computer:
+
+- CPU
+- RAM
+- Storage device
+- Keyboard
+- Mouse
+- Monitor
+
+### Activity 2: Create a Folder
+
+1. Open File Explorer.
+2. Select a suitable location.
+3. Create a folder named `Bosch_Project`.
+4. Open the folder.
+5. Create a text file named `notes.txt`.
+
+### Activity 3: Identify File Extensions
+
+Observe the file extensions of different files and identify their formats.
+
+## 7. Learning Outcomes
+
+After completing this activity, I understood:
+
+- Basic computer hardware components.
+- Functions of CPU, RAM and ROM.
+- Input and output devices.
+- Operating system functions.
+- File extensions and file management.
+- Differences between HDD and SSD.
+
+## 8. Conclusion
+
+This activity improved my understanding of computer hardware, operating systems and file management. These fundamentals provide a strong foundation for learning emerging technologies and engineering innovation.
+
+**Status:** Day 3 Learning Notes Prepared.
